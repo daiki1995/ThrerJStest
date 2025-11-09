@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Three.JS 投擲ゲーム</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="ui-overlay">
+            <div id="score-panel">
+                <h2>投擲ゲーム</h2>
+                <p>スコア: <span id="score">0</span></p>
+                <p>投げた回数: <span id="throws">0</span></p>
+            </div>
+            <div id="controls-info">
+                <h3>操作方法:</h3>
+                <p>マウスドラッグ: 方向と力を調整</p>
+                <p>マウスリリース: 投げる</p>
+                <p>スペースキー: リセット</p>
+            </div>
+            <div id="power-meter">
+                <p>パワー: <span id="power">0</span>%</p>
+                <div id="power-bar">
+                    <div id="power-fill"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
